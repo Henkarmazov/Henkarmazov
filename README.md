@@ -1,5 +1,9 @@
 # 🐳 Hi, I'm Henkaramazov
 
+<p align="center">
+  <img alt="Japanese Rain" src="https://cdn.zass.in/K3pkuDRcbz.gif" width="100%">
+</p>  
+
 **`Backend Developer | API & Database Enthusiast`**
 
 - ⚙️ Currently exploring *Node.js, Express.js, TypeScript, MySQL, and Backend Architecture*
