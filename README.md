@@ -25,3 +25,5 @@
 <p align="center">
   <img alt="Japanese Rain" src="https://cdn.zass.in/6TFFCjavaU.svg" width="100%">
 </p>  
+
+<p>Henkarmazov <sub>Developer</sub></p>
