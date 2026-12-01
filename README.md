@@ -5,7 +5,9 @@
   <img alt="Japanese Rain" src="https://cdn.zass.in/K3pkuDRcbz.gif" width="100%">
 </p>  
 
-**`Backend Developer | API & Database Enthusiast`**
+<p align="center">
+  <b><code>Backend Developer | API & Database Enthusiast</code></b>
+</p>
 
 - ⚙️ Currently exploring *Node.js, Express.js, TypeScript, MySQL, and Backend Architecture*
 - 🗄 Interested in **API development, database management, and server optimization.**
