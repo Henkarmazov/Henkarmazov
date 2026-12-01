@@ -21,5 +21,5 @@
 ---
 
 <p align="center">
-  <img alt="Japanese Rain" src="https://cdn.zass.in/K3pkuDRcbz.gif" width="100%">
+  <img alt="Japanese Rain" src="https://cdn.zass.in/6TFFCjavaU.svg" width="100%">
 </p>  
