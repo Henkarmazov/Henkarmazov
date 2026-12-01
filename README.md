@@ -1,5 +1,5 @@
 
-<h1>🐳 Hi, I'm Henkaramazov</h1>
+<p><bold>🐳 Hi, I'm Henkaramazov</bold></p>
 
 <p align="center">
   <img alt="Japanese Rain" src="https://cdn.zass.in/K3pkuDRcbz.gif" width="100%">
