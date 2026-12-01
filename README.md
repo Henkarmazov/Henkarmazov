@@ -1,4 +1,4 @@
-<h1 align="center">
+<h1 align="center" style="display: inline;">
   🐳 Hi, I'm Henkarmazov
 </h1>
 <p align="center">
