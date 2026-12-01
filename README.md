@@ -1,6 +1,6 @@
-<div align="center">
-  <h1>🐳 Hi, I'm Henkarmazov</h1>
-</div>
+<h1 align="center">
+  🐳 Hi, I'm Henkarmazov
+</h1>
 <p align="center">
   <img alt="Japanese Rain" src="https://cdn.zass.in/K3pkuDRcbz.gif" width="100%">
 </p>  
