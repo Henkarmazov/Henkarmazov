@@ -16,5 +16,5 @@
 ---
 
 <p align="center">
-  <img alt="Snake eating contributions" src="https://cdn.zass.in/ld2cLHcLBb.svg" width="100%">
+  <img alt="Japanese Rain" src="https://cdn.zass.in/K3pkuDRcbz.gif" width="100%">
 </p>  
